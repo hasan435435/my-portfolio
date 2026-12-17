@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Hasan Ahmed Tamim</title>
+  <meta name="description" content="Contact Hasan Ahmed Tamim for project collaboration, job opportunities, or general queries.">
+  <meta name="theme-color" content="#050608">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="index.html" aria-label="Hasan Tamim, home">HASAN TAMIM</a>
+
+      <nav class="nav" aria-label="Main navigation">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">Home</a></li>
+          <li><a class="nav__link" href="about.html">About</a></li>
+          <li><a class="nav__link" href="projects.html">Projects</a></li>
+          <li><a class="nav__link is-active" href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="page-head" aria-labelledby="page-title">
+      <div class="container">
+        <h1 class="page-head__title" id="page-title">Get in <span class="accent">Touch</span></h1>
+        <p class="page-head__lead">Have a project, a job opportunity, or a question? Reach out directly or send a message below.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="contact-title">
+      <div class="container contact">
+
+        <!-- Direct contact card -->
+        <div class="contact__details">
+          <h2 class="section__title" id="contact-title">Direct Contact</h2>
+          <p class="section__intro">The fastest ways to reach me.</p>
+
+          <dl class="bio-list">
+            <div class="bio-list__row">
+              <dt>Phone</dt>
+              <dd><a href="tel:+8801316155576">01316155576</a></dd>
+            </div>
+            <div class="bio-list__row">
+              <dt>Email</dt>
+              <dd><a href="mailto:tamimahmed435435@gmail.com">tamimahmed435435@gmail.com</a></dd>
+            </div>
+            <div class="bio-list__row">
+              <dt>LinkedIn</dt>
+              <dd><a href="#" target="_blank" rel="noopener noreferrer">Hasan Ahmed Tamim</a></dd>
+            </div>
+            <div class="bio-list__row">
+              <dt>Facebook</dt>
+              <dd><a href="#" target="_blank" rel="noopener noreferrer">Hasan Ahmed Tamim</a></dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Contact form -->
+        <form class="form" action="#" method="post">
+          <h2 class="visually-hidden">Contact form</h2>
+
+          <div class="form__group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your full name" required>
+          </div>
+
+          <div class="form__group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+          </div>
+
+          <fieldset class="form__fieldset">
+            <legend>Preferred Contact Method</legend>
+            <div class="choice-group">
+              <label class="choice">
+                <input type="radio" name="contact-method" value="email" checked>
+                Email
+              </label>
+              <label class="choice">
+                <input type="radio" name="contact-method" value="phone">
+                Phone
+              </label>
+            </div>
+          </fieldset>
+
+          <fieldset class="form__fieldset">
+            <legend>Areas of Interest</legend>
+            <div class="choice-group">
+              <label class="choice">
+                <input type="checkbox" name="interest" value="backend-development">
+                Backend Development
+              </label>
+              <label class="choice">
+                <input type="checkbox" name="interest" value="agentic-ai">
+                Agentic AI
+              </label>
+              <label class="choice">
+                <input type="checkbox" name="interest" value="web-design">
+                Web Design
+              </label>
+            </div>
+          </fieldset>
+
+          <div class="form__group">
+            <label for="inquiry">Inquiry Type</label>
+            <select id="inquiry" name="inquiry">
+              <option value="project-collaboration">Project Collaboration</option>
+              <option value="job-opportunity">Job Opportunity</option>
+              <option value="general-query">General Query</option>
+            </select>
+          </div>
+
+          <div class="form__group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Write your message here" required></textarea>
+          </div>
+
+          <div class="form__actions">
+            <button class="btn btn--primary" type="submit">Submit</button>
+            <button class="btn" type="reset">Reset</button>
+            <button class="btn" type="button" onclick="alert('Thank you for contacting Hasan Ahmed Tamim!')">Click Me</button>
+          </div>
+        </form>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" id="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Hasan Ahmed Tamim. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
